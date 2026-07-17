@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Linux
+*.swp
+
+# Conda
+.env
+
+# FastQC reports
+*.zip
+*.html
+
+# QIIME2 visualization files
+*.qzv
+
+# Temporary files
+.DS_Store
+Thumbs.db

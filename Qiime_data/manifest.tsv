@@ -1,0 +1,3 @@
+sampleid	forward-absolute-filepath	reverse-absolute-filepath
+SRR24576534	/home/karuna0722/Metagenomics_Project/Male/raw_reads/SRR24576534_1.fastq.gz	/home/karuna0722/Metagenomics_Project/Male/raw_reads/SRR24576534_2.fastq.gz
+SRR24576517	/home/karuna0722/Metagenomics_Project/Female/raw_reads/SRR24576517_1.fastq.gz	/home/karuna0722/Metagenomics_Project/Female/raw_reads/SRR24576517_2.fastq.gz	
